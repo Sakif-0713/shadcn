@@ -1,3 +1,3 @@
-export default function page() {
-  return <div className="">pages</div>
+export default function users() {
+  return <div className="">users</div>
 }

@@ -17,7 +17,7 @@ import { SidebarTrigger } from './ui/sidebar'
 export default function Navbar() {
   const { theme, setTheme } = useTheme()
   return (
-    <nav className="p-4 flex items-center justify-between">
+    <nav className="p-4 flex items-center justify-between sticky top-0 bg-white/8 backdrop-blur-lg z-10">
       {/* left */}
       <SidebarTrigger />
       {/* right */}
